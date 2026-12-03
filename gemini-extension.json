@@ -1,0 +1,11 @@
+{
+  "name": "trotta-mail",
+  "version": "0.1.0",
+  "description": "An email inbox for your agent, with every message screened before it can be read.",
+  "mcpServers": {
+    "trotta": {
+      "httpUrl": "https://api.trotta.email/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
